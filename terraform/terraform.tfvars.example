@@ -1,0 +1,8 @@
+aws_region       = "ap-south-1"
+project_name     = "meethub-aws"
+instance_type    = "t3.micro"
+
+ami_id           = "YOUR_UBUNTU_AMI_ID"
+key_name         = "YOUR_KEY_PAIR"
+allowed_ssh_cidr = "YOUR_PUBLIC_IP/32"
+github_repo_url  = "https://github.com/vijayvw/meethub-aws.git"
